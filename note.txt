@@ -1,0 +1,15 @@
+EPISODE 01
+----------
+
+React
+Emmet
+Hello world using html
+Hello world using js
+Hello world using React
+CDN
+Difference between framework and Library
+React and ReactDOM
+react.development.js and react.production.js
+crossorigin
+CORS
+Async and Defer
